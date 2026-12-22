@@ -3,124 +3,115 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Персональный сайт Борисова Ивана Андреевича — студента прикладной математики и информатики. Интерактивная демонстрация поиска кратчайшего пути.">
-  <meta name="theme-color" content="#172720">
-  <title>Иван Борисов | Персональная страница</title>
-  <link rel="stylesheet" href="style.css?v=4">
-  <script src="script.js?v=4" defer></script>
+  <meta name="description" content="Персональное портфолио Борисова Ивана Андреевича — прикладная математика и информатика, языки программирования и проекты.">
+  <meta name="theme-color" content="#f5f1e9">
+  <title>Иван Борисов — Портфолио</title>
+  <link rel="stylesheet" href="style.css?v=5">
+  <script src="script.js?v=5" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
   <header class="header">
-    <div class="shell topbar">
-      <a class="logo" href="#main" aria-label="На главную"><span class="logo-sign" aria-hidden="true">ИБ</span> Иван Борисов</a>
-      <nav aria-label="Навигация">
+    <div class="wrap header-inner">
+      <a class="brand" href="#main" aria-label="Иван Борисов, начало страницы"><span class="brand-mark" aria-hidden="true">ИБ</span><span>Иван Борисов</span></a>
+      <nav aria-label="Основная навигация">
         <a href="#about">Обо мне</a>
-        <a href="#lab">Лабиринт</a>
-        <a href="#project">О проекте</a>
+        <a href="#education">Образование</a>
+        <a href="#skills">Навыки</a>
+        <a href="#projects">Проекты</a>
       </nav>
-      <button class="print small-button" type="button">Сохранить резюме</button>
     </div>
   </header>
-
   <main id="main">
-    <section class="intro shell" id="about">
-      <div class="intro-body">
-        <div class="profile-heading">
-          <p class="pretitle">Персональная страница</p>
-          <h1>Борисов<br>Иван <span>Андреевич</span></h1>
-          <p class="intro-text">Студент направления «Прикладная математика и информатика».</p>
-          <a class="primary-button" href="#lab">Попробовать лабиринт <span aria-hidden="true">↘</span></a>
-        </div>
-        <div class="profile-details">
-          <div class="course-block">
-            <span class="course-label">Курс обучения</span>
-            <strong>04</strong>
+    <section class="wrap hero" id="about" aria-labelledby="name">
+      <div class="hero-copy">
+        <p class="eyebrow hero-reveal">Персональное портфолио <span>·</span> Студент 4-го курса</p>
+        <h1 id="name" class="hero-reveal delay-1">Борисов<br>Иван<br><span>Андреевич</span></h1>
+        <div class="hero-description hero-reveal delay-2">
+          <span class="hero-line" aria-hidden="true"></span>
+          <div>
+            <p class="hero-role">Прикладная математика и информатика</p>
+            <p>Изучаю программирование. Среди моих направлений — разработка игровых модов и ИИ-ассистент.</p>
           </div>
-          <div class="field-block">
-            <p class="field-title">Моё направление</p>
-            <p>Математика, алгоритмы, программирование и обработка данных.</p>
-            <div class="field-symbol" aria-hidden="true">
-              <span></span><i></i><span></span><i></i><span></span>
-            </div>
+        </div>
+      </div>
+      <div class="hero-art hero-reveal delay-2" aria-label="Математика, код, идеи — концепция портфолио">
+        <div class="art-corner"><span>ИБ.</span><span>Портфолио</span></div>
+        <div class="art-composition" aria-hidden="true">
+          <span class="art-word">Математика<span>.</span></span>
+          <span class="art-word art-serif">Код<span>.</span></span>
+          <span class="art-word">Идеи<span>.</span></span>
+        </div>
+        <div class="art-footer"><span>МАТЕМАТИКА × ИНФОРМАТИКА</span><span class="art-symbol" aria-hidden="true">↗</span></div>
+      </div>
+    </section>
+    <section class="education band" id="education" aria-labelledby="education-title">
+      <div class="wrap section-grid">
+        <div class="section-lead reveal">
+          <p class="eyebrow">Образование</p>
+          <h2 id="education-title">Моё<br><em>направление.</em></h2>
+        </div>
+        <div class="education-details reveal">
+          <div class="education-title">
+            <h3>Прикладная математика<br>и информатика</h3>
+            <div class="year"><strong>4</strong><span>курс</span></div>
+          </div>
+          <p>Направление сочетает математическое описание задач, алгоритмическое мышление и программную реализацию решений.</p>
+          <div class="topic-list" aria-label="Основные области направления">
+            <span>Математика</span>
+            <span>Алгоритмы</span>
+            <span>Программирование</span>
           </div>
         </div>
       </div>
     </section>
-
-    <section class="shell lab-section" id="lab" aria-labelledby="lab-title">
-      <div class="section-intro">
-        <div>
-          <p class="section-tag">Интерактивная задача</p>
-          <h2 id="lab-title">Из точки А в точку Б.</h2>
-        </div>
-        <p>Построй свой лабиринт и проверь, как алгоритм автоматически находит кратчайший маршрут.</p>
+    <section class="wrap skills section-grid" id="skills" aria-labelledby="skills-title">
+      <div class="section-lead reveal">
+        <p class="eyebrow">Навыки</p>
+        <h2 id="skills-title">Языки<br><em>кода.</em></h2>
+        <p class="section-copy">Языки программирования, с которыми работаю.</p>
       </div>
-      <div class="lab">
-        <aside class="lab-info">
-          <p class="lab-kicker">Поиск в ширину · BFS</p>
-          <h3>Как обойти препятствия?</h3>
-          <p>Нажимай на клетки, чтобы поставить или убрать стену. Затем запусти поиск: алгоритм обходит соседние клетки и восстанавливает путь до цели.</p>
-          <dl class="stats" aria-live="polite">
-            <div><dt>Проверено клеток</dt><dd id="visited-count">0</dd></div>
-            <div><dt>Длина маршрута</dt><dd id="distance">—</dd></div>
-          </dl>
-          <label class="speed-label" for="speed">Скорость поиска <output id="speed-value" for="speed">Средняя</output></label>
-          <input type="range" min="1" max="3" value="2" id="speed">
-          <button type="button" class="primary-button run" id="run">Найти путь</button>
-          <div class="secondary-actions">
-            <button type="button" class="secondary-button" id="randomize">Новый лабиринт</button>
-            <button type="button" class="secondary-button" id="clear">Очистить</button>
-          </div>
-        </aside>
-        <div class="lab-board">
-          <div class="board-top">
-            <p><strong>Поле</strong> <span>9 × 7 клеток</span></p>
-            <span class="board-status" id="status" role="status">Готов к поиску</span>
-          </div>
-          <div id="maze" class="maze" role="group" aria-label="Лабиринт 9 на 7. Нажмите клетку, чтобы поставить или убрать стену."></div>
-          <div class="legend" aria-label="Обозначения">
-            <span><i class="legend-square origin"></i> Старт</span>
-            <span><i class="legend-square destination"></i> Цель</span>
-            <span><i class="legend-square wall"></i> Стена</span>
-            <span><i class="legend-square checked"></i> Обход</span>
-            <span><i class="legend-square path"></i> Путь</span>
-          </div>
-          <noscript><p class="noscript">Для работы лабиринта необходимо включить JavaScript.</p></noscript>
-        </div>
+      <div class="language-list">
+        <article class="language-row reveal">
+          <h3>C<span class="plus">++</span></h3>
+          <p>Компилируемый язык с возможностью управления памятью и ресурсами.</p>
+          <span class="lang-mark" aria-hidden="true">{ }</span>
+        </article>
+        <article class="language-row reveal">
+          <h3>Python</h3>
+          <p>Язык для написания программ, скриптов и автоматизации задач.</p>
+          <span class="lang-mark" aria-hidden="true">[ ]</span>
+        </article>
+        <article class="language-row reveal">
+          <h3>Java</h3>
+          <p>Объектно-ориентированное программирование и разработка приложений.</p>
+          <span class="lang-mark" aria-hidden="true">( )</span>
+        </article>
       </div>
     </section>
-
-    <section class="shell project-section" id="project">
-      <div class="section-intro">
-        <div>
-          <p class="section-tag">О проекте</p>
-          <h2>Сайт как пример алгоритма.</h2>
+    <section class="projects band" id="projects" aria-labelledby="projects-title">
+      <div class="wrap projects-inner">
+        <div class="projects-heading reveal">
+          <div><p class="eyebrow">Проекты и интересы</p><h2 id="projects-title">От идеи<br><em>к реализации.</em></h2></div>
+          <p>Два практических направления, которые интересны мне в разработке.</p>
         </div>
-        <p>Вместо статичного блока с навыками — задача, которую посетитель может изменить и решить прямо на странице.</p>
-      </div>
-      <div class="project-grid">
-        <article class="project-item">
-          <span class="project-icon queue-icon" aria-hidden="true"><i></i><i></i><i></i></span>
-          <h3>Поиск решения</h3>
-          <p>Поиск в ширину использует очередь. Клетки проверяются по мере удаления от старта, поэтому в сетке без весов найденный маршрут имеет минимальную длину.</p>
-        </article>
-        <article class="project-item">
-          <span class="project-icon layout-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-          <h3>Вёрстка и оформление</h3>
-          <p>HTML5 задаёт структуру, CSS Grid и Flexbox отвечают за компоновку на разных устройствах, а JavaScript реализует алгоритм и его анимацию.</p>
-        </article>
-      </div>
-      <div class="tech-strip">
-        <span>HTML5</span><span>CSS Grid</span><span>Flexbox</span><span>JavaScript</span><span>BFS</span>
+        <div class="project-grid">
+          <article class="project reveal game">
+            <div class="project-visual" aria-hidden="true"><div class="pixel-shape"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+            <div class="project-body"><p class="project-type">Игровая разработка</p><h3>Игровые моды</h3><p>Разработка модификаций для игр: изменение игровых механик, расширение контента и работа с логикой игрового мира.</p></div>
+          </article>
+          <article class="project reveal ai">
+            <div class="project-visual" aria-hidden="true"><div class="chat-symbol"><i></i><i></i><i></i></div><div class="chat-symbol secondary"><i></i><i></i></div></div>
+            <div class="project-body"><p class="project-type">Искусственный интеллект</p><h3>ИИ-ассистент</h3><p>Направление разработки, связанное с интеллектуальными помощниками, обработкой запросов и взаимодействием с пользователем.</p></div>
+          </article>
+        </div>
       </div>
     </section>
   </main>
-
   <footer class="footer">
-    <div class="shell footer-inner">
+    <div class="wrap footer-inner">
       <div><strong>Борисов Иван Андреевич</strong><p>Прикладная математика и информатика · 4 курс</p></div>
-      <a href="#main">В начало страницы ↑</a>
+      <a class="back-top" href="#main">В начало страницы <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
 </body>
