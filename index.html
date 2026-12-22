@@ -1,84 +1,127 @@
 <!doctype html>
-<html lang="ru" data-theme="light">
+<html lang="ru">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Персональная визитка Борисова Ивана Андреевича — студента направления «Прикладная математика и информатика».">
-  <meta name="theme-color" content="#f6f3ed">
-  <title>Иван Борисов — Визитка</title>
-  <link rel="stylesheet" href="style.css?v=3">
-  <script src="script.js?v=3" defer></script>
+  <meta name="description" content="Персональный сайт Борисова Ивана Андреевича — студента прикладной математики и информатики. Интерактивная демонстрация поиска кратчайшего пути.">
+  <meta name="theme-color" content="#172720">
+  <title>Иван Борисов | Персональная страница</title>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="script.js?v=4" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="#main" aria-label="Иван Борисов, главная"><span class="brand-mark">иб<span>.</span></span><span class="brand-name">Иван Борисов</span></a>
-      <nav aria-label="Основная навигация">
-        <a href="#main">Профиль</a>
-        <a href="#education">Образование</a>
+  <header class="header">
+    <div class="shell topbar">
+      <a class="logo" href="#main" aria-label="На главную"><span class="logo-sign" aria-hidden="true">ИБ</span> Иван Борисов</a>
+      <nav aria-label="Навигация">
+        <a href="#about">Обо мне</a>
+        <a href="#lab">Лабиринт</a>
+        <a href="#project">О проекте</a>
       </nav>
-      <div class="header-tools">
-        <button id="theme" class="theme-button" type="button" aria-label="Включить тёмную тему" aria-pressed="false"><span class="theme-icon" aria-hidden="true"></span><span class="theme-label">Тема</span></button>
-      </div>
+      <button class="print small-button" type="button">Сохранить резюме</button>
     </div>
   </header>
+
   <main id="main">
-    <section class="wrap hero" aria-labelledby="name-title">
-      <div class="intro">
-        <p class="eyebrow"><span class="square" aria-hidden="true"></span> Персональная визитка</p>
-        <h1 id="name-title">Иван<br>Борисов<span class="accent">.</span></h1>
-        <p class="patronymic">Иван Андреевич Борисов</p>
-        <p class="intro-text">Студент 4-го курса направления «Прикладная математика и информатика».</p>
-        <a class="outline-button" href="#education">Образование <span aria-hidden="true">↓</span></a>
-      </div>
-      <div class="passport-area">
-        <div class="card-toolbar">
-          <span>Цифровая карточка</span>
-          <span id="side-indicator" class="side-indicator" aria-live="polite">Лицевая сторона</span>
+    <section class="intro shell" id="about">
+      <div class="intro-body">
+        <div class="profile-heading">
+          <p class="pretitle">Персональная страница</p>
+          <h1>Борисов<br>Иван <span>Андреевич</span></h1>
+          <p class="intro-text">Студент направления «Прикладная математика и информатика».</p>
+          <a class="primary-button" href="#lab">Попробовать лабиринт <span aria-hidden="true">↘</span></a>
         </div>
-        <div class="card-stage">
-          <div class="passport" id="passport">
-            <section class="face front" id="front" aria-label="Лицевая сторона карточки">
-              <div class="card-top"><span>ПЕРСОНАЛЬНЫЙ ПРОФИЛЬ</span><span class="graphic-icon" aria-hidden="true"></span></div>
-              <div class="card-content">
-                <div class="monogram" aria-hidden="true"><span>И</span><span>Б</span></div>
-                <div class="card-identity">
-                  <p class="card-label">Имя</p>
-                  <h2>Иван<br>Борисов</h2>
-                  <p>Студент · 4 курс</p>
-                </div>
-              </div>
-              <div class="card-bottom"><span>ПРИКЛАДНАЯ МАТЕМАТИКА<br>И ИНФОРМАТИКА</span><span class="card-index">04</span></div>
-            </section>
-            <section class="face back" id="back" aria-label="Оборотная сторона карточки" aria-hidden="true" inert>
-              <div class="card-top"><span>ОБРАЗОВАНИЕ</span><span class="graphic-icon" aria-hidden="true"></span></div>
-              <dl class="card-data">
-                <div><dt>Фамилия, имя, отчество</dt><dd>Борисов Иван Андреевич</dd></div>
-                <div><dt>Направление</dt><dd>Прикладная математика и информатика</dd></div>
-                <div><dt>Курс обучения</dt><dd>4 курс</dd></div>
-              </dl>
-              <div class="card-bottom back-bottom"><span>ПЕРСОНАЛЬНАЯ ВИЗИТКА</span><span class="card-index">ИБ.</span></div>
-            </section>
+        <div class="profile-details">
+          <div class="course-block">
+            <span class="course-label">Курс обучения</span>
+            <strong>04</strong>
+          </div>
+          <div class="field-block">
+            <p class="field-title">Моё направление</p>
+            <p>Математика, алгоритмы, программирование и обработка данных.</p>
+            <div class="field-symbol" aria-hidden="true">
+              <span></span><i></i><span></span><i></i><span></span>
+            </div>
           </div>
         </div>
-        <button type="button" class="flip-button" id="flip" aria-controls="passport" aria-pressed="false"><span class="flip-icon" aria-hidden="true">↻</span><span id="flip-label">Перевернуть карточку</span><span class="flip-arrow" aria-hidden="true">↗</span></button>
       </div>
     </section>
-    <section class="education" id="education" aria-labelledby="education-title">
-      <div class="wrap education-inner">
-        <div class="section-title"><p class="eyebrow"><span class="square" aria-hidden="true"></span> Образование</p><h2 id="education-title">Моё<br>направление.</h2></div>
-        <article class="education-card">
-          <div class="education-description"><p class="label">Направление подготовки</p><h3>Прикладная математика<br>и информатика</h3></div>
-          <div class="education-course"><span>Курс</span><strong>4<span>.</span></strong></div>
+
+    <section class="shell lab-section" id="lab" aria-labelledby="lab-title">
+      <div class="section-intro">
+        <div>
+          <p class="section-tag">Интерактивная задача</p>
+          <h2 id="lab-title">Из точки А в точку Б.</h2>
+        </div>
+        <p>Построй свой лабиринт и проверь, как алгоритм автоматически находит кратчайший маршрут.</p>
+      </div>
+      <div class="lab">
+        <aside class="lab-info">
+          <p class="lab-kicker">Поиск в ширину · BFS</p>
+          <h3>Как обойти препятствия?</h3>
+          <p>Нажимай на клетки, чтобы поставить или убрать стену. Затем запусти поиск: алгоритм обходит соседние клетки и восстанавливает путь до цели.</p>
+          <dl class="stats" aria-live="polite">
+            <div><dt>Проверено клеток</dt><dd id="visited-count">0</dd></div>
+            <div><dt>Длина маршрута</dt><dd id="distance">—</dd></div>
+          </dl>
+          <label class="speed-label" for="speed">Скорость поиска <output id="speed-value" for="speed">Средняя</output></label>
+          <input type="range" min="1" max="3" value="2" id="speed">
+          <button type="button" class="primary-button run" id="run">Найти путь</button>
+          <div class="secondary-actions">
+            <button type="button" class="secondary-button" id="randomize">Новый лабиринт</button>
+            <button type="button" class="secondary-button" id="clear">Очистить</button>
+          </div>
+        </aside>
+        <div class="lab-board">
+          <div class="board-top">
+            <p><strong>Поле</strong> <span>9 × 7 клеток</span></p>
+            <span class="board-status" id="status" role="status">Готов к поиску</span>
+          </div>
+          <div id="maze" class="maze" role="group" aria-label="Лабиринт 9 на 7. Нажмите клетку, чтобы поставить или убрать стену."></div>
+          <div class="legend" aria-label="Обозначения">
+            <span><i class="legend-square origin"></i> Старт</span>
+            <span><i class="legend-square destination"></i> Цель</span>
+            <span><i class="legend-square wall"></i> Стена</span>
+            <span><i class="legend-square checked"></i> Обход</span>
+            <span><i class="legend-square path"></i> Путь</span>
+          </div>
+          <noscript><p class="noscript">Для работы лабиринта необходимо включить JavaScript.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell project-section" id="project">
+      <div class="section-intro">
+        <div>
+          <p class="section-tag">О проекте</p>
+          <h2>Сайт как пример алгоритма.</h2>
+        </div>
+        <p>Вместо статичного блока с навыками — задача, которую посетитель может изменить и решить прямо на странице.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-item">
+          <span class="project-icon queue-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+          <h3>Поиск решения</h3>
+          <p>Поиск в ширину использует очередь. Клетки проверяются по мере удаления от старта, поэтому в сетке без весов найденный маршрут имеет минимальную длину.</p>
         </article>
+        <article class="project-item">
+          <span class="project-icon layout-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <h3>Вёрстка и оформление</h3>
+          <p>HTML5 задаёт структуру, CSS Grid и Flexbox отвечают за компоновку на разных устройствах, а JavaScript реализует алгоритм и его анимацию.</p>
+        </article>
+      </div>
+      <div class="tech-strip">
+        <span>HTML5</span><span>CSS Grid</span><span>Flexbox</span><span>JavaScript</span><span>BFS</span>
       </div>
     </section>
   </main>
-  <footer class="wrap footer">
-    <div><strong>Борисов Иван Андреевич</strong><p>Персональная визитка</p></div>
-    <button class="outline-button print-button" id="print" type="button">Сохранить резюме <span aria-hidden="true">↓</span></button>
-    <a class="back-top" href="#main">Наверх ↑</a>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <div><strong>Борисов Иван Андреевич</strong><p>Прикладная математика и информатика · 4 курс</p></div>
+      <a href="#main">В начало страницы ↑</a>
+    </div>
   </footer>
 </body>
 </html>
